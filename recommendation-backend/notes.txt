@@ -1,0 +1,24 @@
+GIT CMDS:
+
+# current repo link/name
+git remote get-url origin
+
+# check the current root-directory of the repo (.git folder)
+git rev-parse --show-toplevel
+
+#
+git check-ignore -v backend/.env.local
+
+# git add -a or -A
+git add -A
+
+# git branch -m or -M main
+
+
+POWERSHELL:
+
+# remove wrong directory .git
+Remove-Item -Recurse -Force ..\.git
+
+# rename a directory (rec-system -> backend)
+Rename-Item ./rec-system backend
