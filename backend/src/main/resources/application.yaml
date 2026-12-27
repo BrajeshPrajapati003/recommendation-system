@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: recommendation-system
+
+  config:
+    import: optional:file:./.env[.properties]
+
+  output:
+    ansi:
+      enabled: always
+
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+
+      embedding:
+        options:
+          model: nomic-embed-text
+          temperature: 0.7
+
+#    openai:
+#      api-key: ${OPENROUTER_API_KEY}
+#      base-url: ${OPENROUTER_BASE_URL}
+#
+#      embedding:
+#        options:
+#          model: ${EMBEDDING_MODEL}
+
+debug: true
